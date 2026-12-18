@@ -95,7 +95,7 @@
   /* DIVISIONS */
   .head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
   .head p{max-width:400px;color:var(--muted)}
-  .divs{display:grid;grid-template-columns:1.4fr 1fr;gap:20px}
+  .divs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
   .card{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--ink-2);display:flex;flex-direction:column;transition:.35s}
   .card:hover{border-color:rgba(242,238,230,.3);transform:translateY(-4px)}
   .card-art{height:340px;position:relative;overflow:hidden}
@@ -203,7 +203,7 @@
     .cta-card{padding:28px 22px}
     .f-cols{gap:40px}
   }
-.tm{font-size:.45em;vertical-align:super;margin-left:2px;letter-spacing:0;font-weight:400}.h1-eyebrow{display:block;max-width:none;white-space:normal;margin-bottom:22px;font-family:var(--sans);font-style:normal;line-height:1.4}.lockup img,.brand-logo{height:auto}</style>
+.tm{font-size:.45em;vertical-align:super;margin-left:2px;letter-spacing:0;font-weight:400}.h1-eyebrow{display:block;max-width:none;white-space:normal;margin-bottom:22px;font-family:var(--sans);font-style:normal;line-height:1.4}.lockup img,.brand-logo{height:auto}.browser{width:min(420px,86%)}.browser .shot{display:block;width:100%;height:auto}.browser .bar span.url{height:auto;padding:2px 10px;font-size:10px;line-height:1.4;color:rgba(242,238,230,.55);letter-spacing:.02em}</style>
 </head>
 <body>
 
@@ -306,10 +306,10 @@
         </div>
       </article>
       <article class="card reveal">
-        <div class="card-art art-web"><div class="browser"><div class="bar"><i></i><i></i><i></i><span></span></div><div class="pg"><div class="hero-b"></div><div class="ln w60"></div><div class="ln w40"></div><div class="row"><div></div><div></div><div></div></div></div></div></div>
+        <div class="card-art art-web"><div class="browser"><div class="bar"><i></i><i></i><i></i><span class="url">calvora.ca</span></div><img class="shot" src="website-preview.webp" alt="Calvora Group website, designed and built by Calvora" width="800" height="500" loading="lazy"></div></div>
         <div class="card-body">
           <span class="tag live">Now booking</span>
-          <h3>Website Building</h3>
+          <h3>Website building</h3>
           <p>Websites for local businesses that work on phones and computers, on your own domain. Need photos for the site? MH Captures/Media can shoot them.</p>
           <a class="arrow" href="how-we-work.html">See how we work →</a>
         </div>
